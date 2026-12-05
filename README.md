@@ -80,6 +80,9 @@ cd web && npm run build && npx cap sync android
 
 See [web/android/README.md](web/android/README.md) for build instructions.
 
+The stand-alone Kotlin companion app that replaces Nothing X lives in
+[StoneHub/CMF-Companion](https://github.com/StoneHub/CMF-Companion), which uses CMF-Open as a submodule.
+
 ## Install
 
 Requires Python 3.12+ and [uv](https://docs.astral.sh/uv/). For real hardware you also
